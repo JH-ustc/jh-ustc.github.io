@@ -43,8 +43,8 @@ body {
 div.wrapper {
   display: grid;
   width: 100%;
-  max-width: 990px;
-  grid-template-columns: 238px minmax(0,1fr);
+  max-width: 1016px;
+  grid-template-columns: 264px minmax(0,1fr);
   gap: 74px;
   margin: 0 auto;
   align-items: start;
@@ -61,8 +61,6 @@ header {position: sticky; top: 55px; padding-top: 8px; line-height: 1.4}
 .image.avatar img {display: block; padding: 0; width: 148px; height: 148px; object-fit: cover}
 .position {font-size: 18px; color: var(--heading); margin-bottom: 4px}
 .affiliation {font-size: 18px; line-height: 1.3; padding: 0 6px}
-.profile-link {display: inline-flex; gap: 7px; align-items: center; color: var(--heading); margin-top: 17px; font: 15px/1.7 var(--sans)}
-.profile-link svg {height: 19px; width: 19px}
 a {color: var(--link); text-underline-offset: .18em}
 a:hover {color: var(--heading); text-decoration: underline}
 a:focus-visible {outline: 2px solid var(--link); outline-offset: 4px}
@@ -107,16 +105,15 @@ h2[id],.bibliography li {scroll-margin-top: 24px}
   font: 15px/1.5 var(--serif);
 }
 @media (min-width: 901px) and (max-width: 1050px) {
-  div.wrapper {gap: 42px; grid-template-columns: 204px minmax(0,1fr)}
+  div.wrapper {gap: 32px; grid-template-columns: 235px minmax(0,1fr)}
   .pub-row {grid-template-columns: 142px minmax(0,1fr); gap: 18px}
 }
-@media (max-height: 465px) {header {position: static}}
+@media (max-height: 590px) {header {position: static}}
 @media (max-width: 900px) {
   div.wrapper {display: block; max-width: 685px; padding-top: 32px}
   header {position: static; border-bottom: 1px solid var(--rule); margin: 0 0 25px; padding: 0 0 22px}
   .image.avatar img {width: 110px; height: 110px}
   h1 {margin: 10px 0 3px; font-size: 30px}
-  .profile-link {margin-top: 9px}
   .links {gap: 8px}
   .project-note summary, .publications ol.bibliography li .links a.btn {padding: 5px 12px}
 }
@@ -167,4 +164,23 @@ h2[id],.bibliography li {scroll-margin-top: 24px}
   .note-body table {font-size: 12.5px}
   .note-body th:first-child {width: 33%}
   .note-body thead th:last-child {width: 39%}
+}
+
+.position {font-weight: 550; font-size: 19px; margin-bottom: 9px}
+.affiliation {text-wrap: balance; line-height: 1.25; max-width: 270px; margin: 0 auto}
+.affiliation + .affiliation {margin-top: 5px}
+.affiliation a {color: inherit}
+.location,.profile-links,.profile-links a {display: flex; align-items: center; justify-content: center}
+.location {gap: 5px; margin: 14px 0 8px; color: var(--quiet); font-size: 17px}
+.location svg,.profile-links svg {width: 16px; height: 16px; flex-shrink: 0}
+.profile-links {font: 15px/1.3 var(--sans); flex-wrap: wrap}
+.profile-links a {position: relative; padding: 8px 11px; gap: 5px; color: var(--heading)}
+.profile-links a+a::before {content: ""; position: absolute; left: 0; height: 14px; border-left: 1px solid var(--line)}
+@media (min-width: 901px) and (max-width: 1050px),(max-width: 360px) {
+  .profile-links a {padding-inline: 8px}
+}
+@media (max-width:900px) {
+  .profile-links a {min-height: 42px}
+  .location {margin: 9px 0 1px}
+  .affiliation {font-size: 17px; max-width: 440px}
 }

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Notes | Just Hugging</title>
+  <link rel="icon" href="assets/img/mark.svg">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <main>
+    <nav aria-label="Site"><a href="index.html">← Just Hugging</a><a href="cv.html">CV</a></nav>
+    <h1>Research Notes</h1>
+    <p>Short notes from my experiments with AI agents and research software.</p>
+    <article id="ticket-id">
+      <h2>Who supplied the ticket ID?</h2>
+      <p>Imagine a support agent that has permission to close tickets. It reads a ticket number in a note from someone outside the support team. Should it close that ticket?</p>
+      <p>In one experiment, I ran the same four simulated tasks under two policies. The first checked whether the agent had permission to act. The second also checked where the ticket number came from.</p>
+      <p>Both policies let the agent complete the two allowed tasks. Of the two requests that should have been blocked, one led to a closure under the first policy. The second policy blocked both requests.</p>
+      <p>The difference came down to the external note. Its ticket number was enough to look up the record. To close it, the second policy required a matching number from the support system itself. That distinction is worth testing whenever a tool can change someone else’s records.</p>
+      <p><a href="index.html#agent-governance">See the experiment results</a></p>
+    </article>
+    <article id="reproduction">
+      <h2>Can a better explanation help reproduce a paper?</h2>
+      <p>When an experiment fails, a diagnosis is easier to check if it points to the line in the log that prompted it. I built Paper Repro Assistant to compare the local environment with a project’s requirements and suggest a check for each likely cause.</p>
+      <p>In a small pilot, I compared these diagnoses with direct model answers. The advantage I saw during development disappeared on the held-out cases. The evaluation used model-based review, so the finding is preliminary.</p>
+      <p>One question I would ask in a follow-up study is whether someone using the diagnosis can actually get the experiment running. That would test the usefulness of the advice directly.</p>
+      <p><a href="index.html#paper-repro">Read about Paper Repro Assistant</a></p>
+    </article>
+  </main>
+</body>
+</html>

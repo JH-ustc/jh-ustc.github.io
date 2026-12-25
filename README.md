@@ -11,6 +11,8 @@ Open `index.html` in a browser. The site uses static files and requires no build
 ## Structure
 
 - `index.html` contains the profile, interests, news and project summaries. Research, software and coursework appear in separate lists. Expandable notes use native HTML details elements.
+- `cv.html` is the printable CV. Use the print button to save a PDF. The contact address appears here and in the homepage sidebar.
+- `blog.html` contains research notes. The notes and CV share the styles in `assets/css/pages.css`.
 - `assets/css/home.css` contains the layout, typography, mobile and dark theme adjustments.
 - `assets/img/` contains the avatar and project illustrations.
 - `coil/index.html`, `coil/coil.css` and `coil/coil.js` implement the interactive simulation.

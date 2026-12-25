@@ -1,0 +1,23 @@
+main {max-width: 720px; margin: 0 auto; padding: 45px 0 70px}
+nav {display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--rule); font: 15px/1.6 var(--sans)}
+a {text-decoration: none}
+p a {text-decoration: underline; text-decoration-color: var(--line)}
+h1 {margin: 32px 0 12px; font-size: 38px}
+h2 {font-size: 26px; margin: 28px 0 10px}
+h3 {margin: 0 0 3px; font-size: 20px; font-weight: 600}
+p+p {margin-top: 9px}
+.entry {margin: 14px 0}
+article {border-top: 1px solid var(--rule); margin-top: 32px; scroll-margin-top: 12px}
+button {font: 14px/1.5 var(--sans); border: 1px solid var(--line); color: var(--heading); background: var(--paper); border-radius: 4px; padding: 6px 12px; margin-top: 16px; cursor: pointer}
+button:hover {background:var(--hover)}
+@media(max-width:600px){main{padding-top: 20px}h1{font-size:32px}}
+@page {size: A4; margin: 18mm}
+@media print {
+  :root {color-scheme:light; --heading:#173451; --ink:#222; --link:#174969}
+  main {padding:0; max-width:none}
+  nav,button {display:none}
+  h1 {margin-top:0; font-size:24pt}
+  h2 {font-size:16pt; margin:16px 0 5px}
+  h3 {font-size:13pt}
+  .entry {break-inside:avoid; margin:9px 0}
+}
