@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258">
+  <title>mini-agent command line example</title>
+  <rect width="400" height="258" fill="#172d46"/>
+  <path fill="#213d59" d="M0 0H400V44H0Z"/>
+  <circle cx="23" cy="22" r="7" fill="#fa9883"/>
+  <circle cx="47" cy="22" r="7" fill="#f8ca70"/>
+  <circle cx="71" cy="22" r="7" fill="#6bc8ab"/>
+  <g font-family="Consolas,'Liberation Mono',monospace" font-size="22.5" fill="#eef5ff">
+    <text x="211" text-anchor="middle" y="29" fill="#c6d9e9" font-size="21">mini-agent</text>
+    <text x="23" y="91" xml:space="preserve"><tspan fill="#80e3c2">$ </tspan>mini-agent \</text>
+    <text x="49" y="130" fill="#91c8ff">--run-tool <tspan fill="#ffd489">upper</tspan> <tspan fill="#c7e9be">hello</tspan></text>
+    <text x="23" y="174">HELLO</text>
+    <text x="23" y="220" fill="#80e3c2">$</text>
+  </g>
+  <path fill="#a8bdd4" d="M50 200h12v23H50z"/>
+</svg>

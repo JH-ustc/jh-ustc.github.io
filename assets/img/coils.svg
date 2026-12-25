@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258">
+  <title>Coaxial coils with adjustable spacing d</title>
+  <defs>
+    <linearGradient id="paper" x2=".18" y2="1">
+      <stop stop-color="#f5fbfe"/><stop offset="1" stop-color="#e2eff6"/>
+    </linearGradient>
+    <linearGradient id="copper" x2="0.85" y2="0.4">
+      <stop stop-color="#a04a18"/><stop offset="0.24" stop-color="#e89245"/>
+      <stop offset=".42" stop-color="#fcbe72"/><stop offset=".68" stop-color="#bb5517"/>
+      <stop offset=".9" stop-color="#f29d52"/><stop offset="1" stop-color="#ae491b"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 20V0H20" fill="none" stroke="#7297b6" stroke-opacity=".17" stroke-width="1"/>
+    </pattern>
+    <g id="back" fill="none">
+      <path id="backturn" d="M0 -85 A34 85 0 0 0 0 85" stroke="url(#copper)" stroke-width="5"/>
+      <use href="#backturn" x="-5"/><use href="#backturn" x="5"/>
+    </g>
+    <g id="front" fill="none">
+      <path id="turn" d="M0 -85 A34 85 0 0 1 0 85" stroke="url(#copper)" stroke-width="5.5"/>
+      <use href="#turn" x="-5"/><use href="#turn" x="5"/>
+      <path d="M3 -84 A34 85 0 0 1 3 84 M-2 -84 A34 85 0 0 1 -2 84" stroke="#853c16" stroke-width="1.4" opacity=".7"/>
+    </g>
+    <marker id="end" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#355e7e"/></marker>
+  </defs>
+  <rect width="400" height="258" fill="url(#paper)"/><rect width="400" height="258" fill="url(#grid)"/>
+  <g transform="translate(201 129) rotate(-12)">
+    <use href="#back" x="-68"/><use href="#back" x="68"/>
+    <g stroke="#3479a6" stroke-width="1.9" fill="none" opacity=".7">
+      <path d="M-265 -146C-124 -19 -124 -46 0 -46S128 -28 246 -150 M-264 -82C-133 -13 -136 -23 0 -23S136 -13 264 -82"/>
+      <path d="M-265 146C-124 19 -124 46 0 46S128 28 246 150 M-264 82C-133 13 -136 23 0 23S136 13 264 82"/>
+      <path stroke-width="2.4" stroke-dasharray="8 5" d="M-206 0H206"/>
+    </g>
+    <path d="m-24 -51 12 5-12 5Zm-74 23 12 5-12 5ZM8 18l12 5-12 5Zm-32 23 12 5-12 5ZM105 -31l12 4-10 6Z" fill="#276797"/>
+    <g stroke="#355e7e" fill="none">
+      <path stroke-width="1.6" stroke-dasharray="4 4" d="M-68 -88v190M68 -88v190"/>
+      <path stroke-width="2.4" d="M-65 98H65" marker-start="url(#end)" marker-end="url(#end)"/>
+    </g>
+    <path d="M-26 -5H26Q31 0 26 5H-26Q-31 0 -26 -5" fill="#0c426b"/>
+    <use href="#front" x="-68"/><use href="#front" x="68"/>
+    <text font-family="Georgia,serif" font-size="29" font-style="italic" x="0" y="89" text-anchor="middle" fill="#183d60">d</text>
+  </g>
+</svg>
