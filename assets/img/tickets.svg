@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258">
+  <title>Simulated ticket requests with two ID sources</title>
+  <rect width="400" height="258" fill="#eaf4f2"/>
+  <defs>
+    <path id="ticket" d="M24 0H142Q150 0 150 8V30a12 12 0 0 0 0 24V76Q150 84 142 84H24Q16 84 16 76V54a12 12 0 0 0 0-24V8Q16 0 24 0Z" fill="#fff" stroke-width="2.5"/>
+    <path id="mark" d="M45 8V76" stroke-dasharray="5 5" stroke-width="2"/>
+  </defs>
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#287c75" transform="translate(10 30)">
+      <use href="#ticket"/><use href="#mark"/>
+      <path d="M62 27H128M62 43H116M62 59H102" stroke-width="5"/>
+    </g>
+    <g stroke="#b46241" transform="translate(10 145)">
+      <use href="#ticket"/><use href="#mark"/>
+      <path d="M62 27H128M62 43H116M62 59H102" stroke-width="5"/>
+    </g>
+    <path d="M166 72H313M305 64l8 8-8 8" stroke="#287c75"/>
+    <path d="M166 187H313M305 179l8 8-8 8" stroke="#b46241" stroke-dasharray="6 7"/>
+    <rect x="209" y="28" width="52" height="202" rx="9" fill="#264f64"/>
+    <circle cx="235" cy="72" r="10" fill="#94dfc8"/>
+    <rect x="225" y="177" width="20" height="20" rx="3" fill="#ffbb91"/>
+    <circle cx="348" cy="72" r="28" fill="#187467"/>
+    <path d="M334 73l10 9 18-21" stroke="white" stroke-width="6"/>
+    <circle cx="348" cy="187" r="28" fill="#b75a38"/>
+    <path d="M337 176l22 22m0-22-22 22" stroke="white" stroke-width="6"/>
+  </g>
+</svg>

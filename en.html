@@ -1,89 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Just Hugging | University of Science and Technology of China</title>
-  <meta name="description" content="I’m at the University of Science and Technology of China. I use code to test my physical intuition. Here you’ll find my coursework, numerical experiments and open-source projects.">
-  <link rel="alternate" hreflang="zh-CN" href="index.html">
-  <link rel="alternate" hreflang="en" href="en.html">
-  <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/publications.css">
-  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="canonical" href="https://jh-ustc.github.io/">
+  <script>location.replace("index.html" + location.search + location.hash);</script>
 </head>
 <body>
-  <div class="wrapper">
-    <header>
-      <span class="image avatar"><img src="assets/img/avatar.jpg" alt="" width="148" height="148"></span>
-      <h1 lang="en">Just Hugging</h1>
-      <p class="affiliation">University of Science and Technology of China</p>
-      <a class="profile-link" href="https://github.com/JH-ustc" aria-label="GitHub · JH-ustc">
-        <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-mark-github" aria-hidden="true" data-component="Octicon" fill="currentColor"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"></path></svg> @JH-ustc
-      </a>
-    </header>
-    <section role="main">
-      <div class="block" id="about">
-        <div class="opening">
-          <h2>About Me</h2>
-          <nav class="language" aria-label="Language"><a lang="zh-CN" hreflang="zh-CN" href="index.html">中文</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">English</span></nav>
-        </div>
-        <p>I’m at the University of Science and Technology of China. I use code to test my physical intuition. Here you’ll find my coursework, numerical experiments and open-source projects.</p>
-      </div>
-      <div class="block" id="interests">
-        <h2>Research Interests</h2>
-        <ul class="interest-list">
-          <li><strong>Computational physics</strong> — coil design, magnetic field compensation and finite elements.</li>
-          <li><strong>AI agents</strong> — tool use, command-line interfaces and automated testing.</li>
-        </ul>
-      </div>
-      <div class="block" id="news">
-        <h2>News</h2>
-        <ul class="news">
-          <li><time datetime="2026-12">Dec 2026</time><span>Shared my paper, data and an <a href="coil/en.html">interactive magnetic field demo</a>.</span></li>
-          <li><time datetime="2026-11">Nov 2026</time><span>Added command-line tool execution and argument checks to <a href="https://github.com/JH-ustc/mini-agent">mini-agent</a>.</span></li>
-        </ul>
-      </div>
-      <h2 id="projects">Selected Work</h2>
-      <div class="publications">
-        <ol class="bibliography">
-          <li>
-            <div class="pub-row">
-              <a class="figure" href="https://github.com/JH-ustc/helmholtz-coil-spacing" aria-label="How Sample Shape Affects the Optimal Spacing of Coaxial Circular Coils for Magnetic Field Compensation">
-                <img class="teaser" src="assets/img/coils.svg" width="400" height="258" alt="">
-              </a>
-              <div class="col-sm-9">
-                <h3 class="title"><a href="https://github.com/JH-ustc/helmholtz-coil-spacing">How Sample Shape Affects the Optimal Spacing of Coaxial Circular Coils for Magnetic Field Compensation</a></h3>
-                <p class="details">My MATLAB simulations and Python checks show that a rod needs wider coil spacing to minimize the residual field, while a thin disk needs narrower spacing.</p>
-                <div class="links">
-                  <a class="btn" href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/paper.pdf">Paper PDF</a>
-                  <a class="btn" href="coil/en.html">Live demo</a>
-                  <a class="btn" href="https://github.com/JH-ustc/helmholtz-coil-spacing">Code</a>
-                  <a class="btn" href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/matlab/results/sizes.csv">Data</a>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li>
-            <div class="pub-row">
-              <a class="figure" href="https://github.com/JH-ustc/mini-agent" aria-label="mini-agent · A small Python agent toolkit">
-                <img class="teaser" src="assets/img/mini-agent.svg" width="400" height="258" alt="">
-              </a>
-              <div class="col-sm-9">
-                <h3 class="title"><a href="https://github.com/JH-ustc/mini-agent">mini-agent · A small Python agent toolkit</a></h3>
-                <p class="details">A Python tool registry with a command-line interface. List the available tools or run upper to convert text to uppercase.</p>
-                <div class="links">
-                  <a class="btn" href="https://github.com/JH-ustc/mini-agent">Code</a>
-                  <a class="btn" href="https://github.com/JH-ustc/mini-agent#quick-start">Quick start</a>
-                  <a class="btn" href="https://github.com/JH-ustc/mini-agent/tree/main/tests">Tests</a>
-                </div>
-              </div>
-            </div>
-          </li>
-        </ol>
-      </div>
-      <p class="credit" lang="en">Theme adapted from <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a>.</p>
-    </section>
-  </div>
+  <noscript><a href="index.html">Visit the homepage</a></noscript>
 </body>
 </html>

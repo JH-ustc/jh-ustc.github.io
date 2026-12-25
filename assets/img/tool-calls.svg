@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258">
+  <title>Chat and structured tool calls in AnythingLLM</title>
+  <rect width="400" height="258" fill="#e6f0f6"/>
+  <path d="M52 32H242Q260 32 260 50V126Q260 144 242 144H105L60 178V144H52Q34 144 34 126V50Q34 32 52 32" fill="#fff" stroke="#87a7bd" stroke-width="3"/>
+  <path d="M63 65h157M63 87h127M63 109h76" stroke-linecap="round" stroke="#5983a1" stroke-width="9"/>
+  <path d="M176 103H346Q366 103 366 123V184Q366 204 346 204H337V233L292 204H176Q156 204 156 184V123Q156 103 176 103" fill="#214f6e"/>
+  <path d="M216 135l-22 19 22 19M305 135l22 19-22 19" stroke="#92dcbf" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="8"/>
+  <path d="M244 154l12 12 22-26" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="8"/>
+</svg>

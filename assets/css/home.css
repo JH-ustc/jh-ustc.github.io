@@ -15,8 +15,8 @@
   --rule: #dbe4ec;
   --line: #95adc1;
   --hover: #edf6fc;
-  --serif: "Crimson Pro","Noto Serif SC","Songti SC","Source Han Serif SC",STSong,serif;
-  --sans: "Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --serif: "Crimson Pro",Georgia,serif;
+  --sans: "Segoe UI",system-ui,sans-serif;
 }
 @media(prefers-color-scheme:dark) {
   :root {
@@ -36,10 +36,10 @@ body {
   padding: 0 32px;
   color: var(--ink);
   background: var(--paper);
-  font: 16px/1.85 var(--sans);
+  font: 19px/1.48 var(--serif);
   overflow-wrap: anywhere;
 }
-html:lang(en) body {font: 19px/1.48 var(--serif)}
+
 div.wrapper {
   display: grid;
   width: 100%;
@@ -53,40 +53,33 @@ div.wrapper {
 h1,h2,h3,strong {color: var(--heading)}
 h1,h2 {font-family: var(--serif); line-height: 1.26}
 h1 {font-size: 33px; font-weight: 560; margin: 18px 0 6px}
-h2 {font-size: 24px; font-weight: 665; margin: 0 0 12px; letter-spacing: .035em}
-html:lang(en) h2 {font-size: 28px; font-weight: 565; letter-spacing: normal}
+h2 {font-size: 28px; font-weight: 565; margin: 0 0 12px}
 strong {font-weight: 570}
 header,section {float: none; width: auto; padding: 0; margin: 0}
 header {position: sticky; top: 55px; padding-top: 8px; line-height: 1.4}
 .image.avatar {display: inline-block; vertical-align: top}
 .image.avatar img {display: block; padding: 0; width: 148px; height: 148px; object-fit: cover}
-.affiliation {font-size: 16px; color: var(--ink)}
-html:lang(en) .affiliation {font-size: 18px; line-height: 1.3; padding: 0 6px}
+.affiliation {font-size: 18px; line-height: 1.3; padding: 0 6px}
 .profile-link {display: inline-flex; gap: 7px; align-items: center; color: var(--heading); margin-top: 17px; font: 15px/1.7 var(--sans)}
 .profile-link svg {height: 19px; width: 19px}
 a {color: var(--link); text-underline-offset: .18em}
 a:hover {color: var(--heading); text-decoration: underline}
 a:focus-visible {outline: 2px solid var(--link); outline-offset: 4px}
 section {border: none; min-width: 0}
-.opening {display: flex; align-items: baseline; justify-content: space-between; gap: 10px}
-.language {font: 14px/1.6 var(--sans); white-space: nowrap; align-self: flex-start; margin-top: 1px}
-.language span[aria-current] {color: var(--heading); font-weight: 600}
-.language .slash {color: var(--line); margin: 0 9px}
 p,ul,ol {margin: 0}
 .block {margin-bottom: 29px}
 #about p {text-wrap: balance}
-.publications ol.bibliography li h3.title {text-wrap: balance}
 .interest-list {padding-left: 1.28em}
 .interest-list li::marker {color: var(--link); font-size: .84em}
 .interest-list li+li,.news li+li {margin-top: 4px}
-.interest-list strong {margin-right: .8em; color: var(--ink); font-weight: 650}
-html:lang(en) .interest-list strong {margin-right: .2em}
+.interest-list strong {margin-right: .2em; color: var(--ink); font-weight: 650}
 .news {list-style: none; padding: 0}
 .news li {display: grid; grid-template-columns: 79px 1fr; gap: 8px; align-items: baseline}
 .news time {font: 550 18px/1.3 var(--serif); color: var(--quiet); font-variant-numeric: tabular-nums}
 .news a {text-decoration: underline; text-decoration-color: var(--line)}
 .news a:hover {text-decoration-color: currentColor}
-#projects {scroll-margin-top: 24px}
+h2[id],.bibliography li {scroll-margin-top: 24px}
+#software {margin-top: 36px}
 .publications {margin: 0}
 .publications ol.bibliography li {min-height: 0; margin: 0}
 .publications ol.bibliography li+li {margin-top: 26px}
@@ -98,17 +91,15 @@ html:lang(en) .interest-list strong {margin-right: .2em}
 }
 .publications ol.bibliography li .col-sm-9 {padding: 0; min-width: 0}
 .publications ol.bibliography li .title {
-  font: 620 17px/1.55 var(--sans); text-wrap: pretty; margin: 0 0 5px;
+  font: 600 21px/1.13 var(--serif); color: var(--link); text-wrap: balance; margin: 0 0 5px;
 }
-html:lang(en) .publications ol.bibliography li .title {font: 600 21px/1.1 var(--serif)}
-.details {font-size: 14.5px; line-height: 1.72; color: var(--ink)}
-html:lang(en) .details {font-size: 17.5px; line-height: 1.4}
+.details {font-size: 17.5px; line-height: 1.4}
 .links {display: flex; gap: 7px; flex-wrap: wrap; margin-top: 10px}
-.publications ol.bibliography li .links a.btn {
+.project-note summary, .publications ol.bibliography li .links a.btn {
   border: 1px solid var(--line); border-radius: 4px; color: var(--heading);
   padding: 3px 10px; font: 13px/1.45 var(--sans); text-align: center;
 }
-.publications ol.bibliography li .links a.btn:hover {
+.project-note summary:hover, .publications ol.bibliography li .links a.btn:hover {
   color: var(--link); border-color: var(--link); background: var(--hover); text-decoration: none;
 }
 .credit {
@@ -127,33 +118,54 @@ html:lang(en) .details {font-size: 17.5px; line-height: 1.4}
   h1 {margin: 10px 0 3px; font-size: 30px}
   .profile-link {margin-top: 9px}
   .links {gap: 8px}
-  .publications ol.bibliography li .links a.btn {padding: 5px 12px}
+  .project-note summary, .publications ol.bibliography li .links a.btn {padding: 5px 12px}
 }
 @media (max-width: 600px) {
-  body {padding: 0 22px; font-size: 15.5px; line-height: 1.8}
+  body {padding: 0 22px; font-size: 18px; line-height: 1.48}
   div.wrapper {padding-top: 28px}
-  h2 {font-size: 22px; margin-bottom: 9px}
+  h2 {font-size: 25px; margin-bottom: 9px}
   .block {margin-bottom: 25px}
   .news li {grid-template-columns: 66px minmax(0,1fr)}
   .news li+li {margin-top: 9px}
   .news time {font-size: 16px}
   .interest-list li+li {margin-top: 8px}
-  .interest-list strong:lang(zh) {display: block}
   .pub-row {grid-template-columns: 1fr; gap: 12px}
   .figure {width: min(65%,228px)}
   .publications ol.bibliography li+li {margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--rule)}
-  .publications ol.bibliography li .title {font-size: 17px}
-  .details {font-size: 15px; line-height: 1.7}
+  .publications ol.bibliography li .title {font-size: 21px}
+  .details {font-size: 17.5px; line-height: 1.43}
   .credit {margin-top: 30px}
 }
 @media (max-width: 360px) {
   body {padding: 0 17px}
-  .language {font-size: 13px}
-  .language .slash {margin: 0 6px}
 }
 @media print {
-  body,html:lang(en) body {background: white; color: black; font-size: 11pt; padding: 0}
+  body {background: white; color: black; font-size: 11pt; padding: 0}
   header {position: static}
-  .language,.credit {display: none}
+  .credit {display: none}
   .pub-row {break-inside: avoid}
+}
+
+.project-note {margin-top: 10px}
+.project-note summary {display: inline-flex; align-items: center; gap: 7px; cursor: pointer; list-style: none; vertical-align: top}
+.project-note summary::-webkit-details-marker {display: none}
+.project-note summary::after {content: ""; width: 5px; height: 5px; transform: rotate(45deg); border: solid currentColor; border-width: 0 1.5px 1.5px 0; margin: -3px 1px 0 2px}
+.project-note[open] summary::after {transform: rotate(225deg); margin: 3px 1px 0 2px}
+.project-note summary:focus-visible {outline: 2px solid var(--link); outline-offset: 4px}
+.note-body {margin-top: 10px; border-left: 2px solid var(--rule); padding: 0 0 0 14px; font: 17px/1.42 var(--serif)}
+.note-body p+p {margin-top: 8px}
+.note-body a {text-decoration: underline}
+.note-body table {table-layout: fixed; font: 13.5px/1.4 var(--sans); margin: 12px 0}
+.note-body caption {text-align: left; font-weight: 600; margin-bottom: 6px; color: var(--heading)}
+.note-body th,.note-body td {border-color: var(--rule); text-align: center; color: var(--ink); padding: 7px 4px; vertical-align: middle}
+.note-body th {font-weight: 550}
+.note-body th:first-child {width: 38%; padding-left: 0; text-align: left}
+.pub-row:has(.project-note) {align-items: start}
+.pub-row:has(.project-note) .figure {margin-top: 8px}
+@media (max-width:600px){
+  .pub-row:has(.project-note) .figure {margin-top: 0}
+  .note-body {padding-left: 10px}
+  .note-body table {font-size: 12.5px}
+  .note-body th:first-child {width: 33%}
+  .note-body thead th:last-child {width: 39%}
 }

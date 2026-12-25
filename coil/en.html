@@ -4,68 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Coaxial circular coils: spacing and residual field</title>
-  <meta name="description" content="Choose a sample to compare the residual field at classic and optimal coil spacings. Each change in spacing recalibrates the current to cancel the field exactly at the center.">
-  <link rel="alternate" hreflang="zh-CN" href="index.html">
-  <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="coil.css">
-  <script defer src="coil.js"></script>
+  <link rel="canonical" href="index.html">
+  <script>location.replace("index.html" + location.search + location.hash);</script>
 </head>
 <body>
-  <nav aria-label="Navigation">
-    <a href="../en.html#projects"><span aria-hidden="true">←</span> Back to homepage</a>
-    <a id="language" href="index.html" lang="zh-CN" hreflang="zh-CN" aria-label="中文">中文</a>
-  </nav>
-  <main id="helm-window">
-    <header>
-      <h1>Residual magnetic field in the sample cross section</h1>
-      <p>Choose a sample to compare the residual field at classic and optimal coil spacings. Each change in spacing recalibrates the current to cancel the field exactly at the center.</p>
-    </header>
-    <noscript>Enable JavaScript to run this simulation.</noscript>
-    <div class="experiment">
-      <div class="presets" role="group" aria-label="Sample presets">
-        <button type="button" id="wh-stick">Axial rod</button>
-        <button type="button" id="wh-disk">Thin disk</button>
-        <button type="button" id="wh-solid">Cylinder</button>
-      </div>
-      <div class="sizes">
-        <label class="form-label" for="wh-a">
-          <span>Radius <i>a/R</i> <output id="wh-ra" for="wh-a">0.00</output></span>
-          <input class="form-range" id="wh-a" type="range" min="0" max="0.4" step="0.01" value="0.00" aria-label="Sample radius divided by coil radius">
-        </label>
-        <label class="form-label" for="wh-h">
-          <span>Half-height <i>h/R</i> <output id="wh-rh" for="wh-h">0.30</output></span>
-          <input class="form-range" id="wh-h" type="range" min="0" max="0.4" step="0.01" value="0.30" aria-label="Sample half-height divided by coil radius">
-        </label>
-      </div>
-      <figure>
-        <div class="fieldbox">
-          <svg class="w-plot" id="wh-plot" role="img" aria-label="Cross section through the coil axis. Arrows show the residual field and shading marks the sample."></svg>
-        </div>
-        <figcaption>
-          <span>Arrow lengths scale with the square root of the field magnitude. Each plot is normalized independently.</span>
-          <span>Exact cancellation at the center.</span>
-        </figcaption>
-      </figure>
-      <div class="spacing">
-        <label class="form-label" for="wh-d">
-          <span>Coil spacing <i>d/R</i> <output id="wh-rd" for="wh-d">1.00000</output></span>
-          <input class="form-range" id="wh-d" type="range" min="0.9" max="1.1" step="0.00001" value="1.00000" aria-label="Coil spacing divided by coil radius">
-        </label>
-      </div>
-      <div class="modes" role="group" aria-label="Spacing presets">
-        <button type="button" id="wh-one"><span class="mode">Classic</span> <span class="value">1.00000</span></button>
-        <button type="button" id="wh-full"><span class="mode">Optimum</span> <span class="value"></span></button>
-        <button type="button" id="wh-ax" hidden><span class="mode">Axial optimum</span> <span class="value"></span></button>
-      </div>
-    </div>
-    <div aria-live="polite" aria-atomic="true" id="wh-res">
-      <div>Relative RMS residual of the full field <strong id="wh-rms"></strong></div>
-      <div>Change from classic spacing <strong id="wh-change"></strong></div>
-    </div>
-  </main>
-  <footer>
-    <p>The preset rod half-length and disk radius are both 0.30 <i>R</i>. Axial and radial coordinates are measured in units of the coil radius <i>R</i>. The search range is 0.90 ≤ <i>d/R</i> ≤ 1.10.</p>
-    <p>This demo uses simplified numerical quadrature for circular loops. The cylinder is an additional example. For quantitative results, see the <a href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/paper.pdf">paper</a> and the <a href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/matlab/results/sizes.csv">data table</a>.</p>
-  </footer>
+  <noscript><a href="index.html">Open the magnetic field demonstration</a></noscript>
 </body>
 </html>

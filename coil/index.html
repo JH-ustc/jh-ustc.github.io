@@ -1,71 +1,69 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>共轴双圆线圈的间距与剩余场</title>
-  <meta name="description" content="选择样品，比较经典间距和最优间距下的剩余场。每次调距后，电流都重新标定到中心恰好补偿。">
-  <link rel="alternate" hreflang="en" href="en.html">
+  <title>Coaxial circular coils: spacing and residual field</title>
+  <meta name="description" content="Choose a sample to compare the residual field at classic and optimal coil spacings. Each change in spacing recalibrates the current to cancel the field exactly at the center.">
   <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="coil.css">
   <script defer src="coil.js"></script>
 </head>
 <body>
-  <nav aria-label="导航">
-    <a href="../index.html#projects"><span aria-hidden="true">←</span> 返回主页</a>
-    <a id="language" href="en.html" lang="en" hreflang="en" aria-label="English">EN</a>
+  <nav aria-label="Navigation">
+    <a href="../index.html#projects"><span aria-hidden="true">←</span> Back to homepage</a>
   </nav>
   <main id="helm-window">
     <header>
-      <h1>样品截面内的剩余磁场</h1>
-      <p>选择样品，比较经典间距和最优间距下的剩余场。每次调距后，电流都重新标定到中心恰好补偿。</p>
+      <h1>Residual magnetic field in the sample cross section</h1>
+      <p>Choose a sample to compare the residual field at classic and optimal coil spacings. Each change in spacing recalibrates the current to cancel the field exactly at the center.</p>
     </header>
-    <noscript>请启用 JavaScript 以运行数值演示。</noscript>
+    <noscript>Enable JavaScript to run this simulation.</noscript>
     <div class="experiment">
-      <div class="presets" role="group" aria-label="样品预设">
-        <button type="button" id="wh-stick">轴向细棒</button>
-        <button type="button" id="wh-disk">薄圆片</button>
-        <button type="button" id="wh-solid">圆柱样品</button>
+      <div class="presets" role="group" aria-label="Sample presets">
+        <button type="button" id="wh-stick">Axial rod</button>
+        <button type="button" id="wh-disk">Thin disk</button>
+        <button type="button" id="wh-solid">Cylinder</button>
       </div>
       <div class="sizes">
         <label class="form-label" for="wh-a">
-          <span>半径 <i>a/R</i> <output id="wh-ra" for="wh-a">0.00</output></span>
-          <input class="form-range" id="wh-a" type="range" min="0" max="0.4" step="0.01" value="0.00" aria-label="半径与线圈半径之比">
+          <span>Radius <i>a/R</i> <output id="wh-ra" for="wh-a">0.00</output></span>
+          <input class="form-range" id="wh-a" type="range" min="0" max="0.4" step="0.01" value="0.00" aria-label="Sample radius divided by coil radius">
         </label>
         <label class="form-label" for="wh-h">
-          <span>半高 <i>h/R</i> <output id="wh-rh" for="wh-h">0.30</output></span>
-          <input class="form-range" id="wh-h" type="range" min="0" max="0.4" step="0.01" value="0.30" aria-label="半高与线圈半径之比">
+          <span>Half-height <i>h/R</i> <output id="wh-rh" for="wh-h">0.30</output></span>
+          <input class="form-range" id="wh-h" type="range" min="0" max="0.4" step="0.01" value="0.30" aria-label="Sample half-height divided by coil radius">
         </label>
       </div>
       <figure>
         <div class="fieldbox">
-          <svg class="w-plot" id="wh-plot" role="img" aria-label="过线圈轴的截面，箭头表示剩余场，阴影为样品。"></svg>
+          <svg class="w-plot" id="wh-plot" role="img" aria-label="Cross section through the coil axis. Arrows show the residual field and shading marks the sample."></svg>
         </div>
         <figcaption>
-          <span>箭长按场强的平方根缩放，每幅图单独归一化</span>
-          <span>中心精确抵消</span>
+          <span>Arrow lengths scale with the square root of the field magnitude. Each plot is normalized independently.</span>
+          <span>Exact cancellation at the center.</span>
         </figcaption>
       </figure>
       <div class="spacing">
         <label class="form-label" for="wh-d">
-          <span>线圈间距 <i>d/R</i> <output id="wh-rd" for="wh-d">1.00000</output></span>
-          <input class="form-range" id="wh-d" type="range" min="0.9" max="1.1" step="0.00001" value="1.00000" aria-label="间距与半径之比">
+          <span>Coil spacing <i>d/R</i> <output id="wh-rd" for="wh-d">1.00000</output></span>
+          <input class="form-range" id="wh-d" type="range" min="0.9" max="1.1" step="0.00001" value="1.00000" aria-label="Coil spacing divided by coil radius">
         </label>
       </div>
-      <div class="modes" role="group" aria-label="间距预设">
-        <button type="button" id="wh-one"><span class="mode">经典</span> <span class="value">1.00000</span></button>
-        <button type="button" id="wh-full"><span class="mode">最优</span> <span class="value"></span></button>
-        <button type="button" id="wh-ax" hidden><span class="mode">仅轴向最优</span> <span class="value"></span></button>
+      <div class="modes" role="group" aria-label="Spacing presets">
+        <button type="button" id="wh-one"><span class="mode">Classic</span> <span class="value">1.00000</span></button>
+        <button type="button" id="wh-full"><span class="mode">Optimum</span> <span class="value"></span></button>
+        <button type="button" id="wh-ax" hidden><span class="mode">Axial optimum</span> <span class="value"></span></button>
       </div>
     </div>
     <div aria-live="polite" aria-atomic="true" id="wh-res">
-      <div>全场相对均方根残差 <strong id="wh-rms"></strong></div>
-      <div>较经典间距 <strong id="wh-change"></strong></div>
+      <div>Relative RMS residual of the full field <strong id="wh-rms"></strong></div>
+      <div>Change from classic spacing <strong id="wh-change"></strong></div>
     </div>
   </main>
   <footer>
-    <p>细棒半长和圆片半径预设为 0.30 <i>R</i>。轴向、径向坐标都以线圈半径 <i>R</i> 为单位。搜索范围为 0.90 ≤ <i>d/R</i> ≤ 1.10。</p>
-    <p>本页采用简化圆环求积，圆柱是扩展算例。论文定量结果见<a href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/paper.pdf">正文</a>及<a href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/matlab/results/sizes.csv">数值表</a>。</p>
+    <p>The preset rod half-length and disk radius are both 0.30 <i>R</i>. Axial and radial coordinates are measured in units of the coil radius <i>R</i>. The search range is 0.90 ≤ <i>d/R</i> ≤ 1.10.</p>
+    <p>This demo uses simplified numerical quadrature for circular loops. The cylinder is an additional example. For quantitative results, see the <a href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/paper.pdf">paper</a> and the <a href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/matlab/results/sizes.csv">data table</a>.</p>
   </footer>
 </body>
 </html>

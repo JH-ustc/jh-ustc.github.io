@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Just Hugging | 中国科学技术大学</title>
-  <meta name="description" content="我来自中国科学技术大学，喜欢用代码检验物理直觉。这里收录了我的课程论文、数值实验和开源项目。">
-  <link rel="alternate" hreflang="zh-CN" href="index.html">
-  <link rel="alternate" hreflang="en" href="en.html">
+  <title>Just Hugging | University of Science and Technology of China</title>
+  <meta name="description" content="Research and software by Just Hugging at the University of Science and Technology of China. Computational physics, AI agents and reproducible experiments.">
+  <link rel="canonical" href="https://jh-ustc.github.io/">
   <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/publications.css">
@@ -17,65 +16,164 @@
     <header>
       <span class="image avatar"><img src="assets/img/avatar.jpg" alt="" width="148" height="148"></span>
       <h1 lang="en">Just Hugging</h1>
-      <p class="affiliation">中国科学技术大学</p>
+      <p class="affiliation">University of Science and Technology of China</p>
       <a class="profile-link" href="https://github.com/JH-ustc" aria-label="GitHub · JH-ustc">
         <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-mark-github" aria-hidden="true" data-component="Octicon" fill="currentColor"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"></path></svg> @JH-ustc
       </a>
     </header>
     <section role="main">
       <div class="block" id="about">
-        <div class="opening">
-          <h2>关于我</h2>
-          <nav class="language" aria-label="语言"><span aria-current="page">中文</span><span class="slash" aria-hidden="true">/</span><a lang="en" hreflang="en" href="en.html">English</a></nav>
-        </div>
-        <p>我来自中国科学技术大学，喜欢用代码检验物理直觉。这里收录了我的课程论文、数值实验和开源项目。</p>
+        <h2>About Me</h2>
+        <p>I’m at the University of Science and Technology of China. I use simulations to test ideas in physics and build tools to study how AI agents make decisions.</p>
       </div>
       <div class="block" id="interests">
-        <h2>研究兴趣</h2>
+        <h2>Research Interests</h2>
         <ul class="interest-list">
-          <li><strong>计算电磁学</strong>磁场补偿、线圈几何优化与有限元仿真</li>
-          <li><strong>智能体开发</strong>工具调用、命令行交互与自动化测试</li>
+          <li><strong>Computational physics</strong> — magnetic field simulation and coil design.</li>
+          <li><strong>AI agents</strong> — tool use, authorization and reproducible evaluation.</li>
         </ul>
       </div>
       <div class="block" id="news">
-        <h2>近期动态</h2>
+        <h2>News</h2>
         <ul class="news">
-          <li><time datetime="2026-12">2026.12</time><span>公开了电磁学课程论文、仿真数据和<a href="coil/index.html">磁场交互演示</a>。</span></li>
-          <li><time datetime="2026-11">2026.11</time><span>为 <a href="https://github.com/JH-ustc/mini-agent">mini-agent</a> 加入了命令行工具调用和参数检查。</span></li>
+          <li><time datetime="2026-12">Dec 2026</time><span>Shared my course paper and an <a href="coil/index.html">interactive magnetic field demo</a>.</span></li>
+          <li><time datetime="2026-12">Dec 2026</time><span>Completed six <a href="#agent-governance">experiments on agent permissions</a> with simulated tickets.</span></li>
+          <li><time datetime="2026-11">Nov 2026</time><span>Fixed tool calls and chat scrolling in <a href="#anythingllm">my fork of AnythingLLM</a>.</span></li>
         </ul>
       </div>
-      <h2 id="projects">课程论文与项目</h2>
+      <h2 id="projects">Selected Research</h2>
       <div class="publications">
         <ol class="bibliography">
-          <li>
+          <li id="coil-spacing">
             <div class="pub-row">
-              <a class="figure" href="https://github.com/JH-ustc/helmholtz-coil-spacing" aria-label="磁场补偿中样品形状对共轴双圆线圈最优间距的影响">
+              <a class="figure" href="https://github.com/JH-ustc/helmholtz-coil-spacing" aria-label="How Sample Shape Affects the Optimal Spacing of Coaxial Circular Coils for Magnetic Field Compensation">
                 <img class="teaser" src="assets/img/coils.svg" width="400" height="258" alt="">
               </a>
               <div class="col-sm-9">
-                <h3 class="title"><a href="https://github.com/JH-ustc/helmholtz-coil-spacing">磁场补偿中样品形状对共轴双圆线圈最优间距的影响</a></h3>
-                <p class="details">我用 MATLAB 仿真和 Python 复核了两种样品的磁场分布。要减小剩余磁场，细棒需要拉开线圈，薄圆片则需要让线圈靠拢。</p>
+                <h3 class="title"><a href="https://github.com/JH-ustc/helmholtz-coil-spacing">How Sample Shape Affects the Optimal Spacing of Coaxial Circular Coils for Magnetic Field Compensation</a></h3>
+                <p class="details">My MATLAB simulations and Python checks show that a rod needs wider coil spacing to minimize the residual field, while a thin disk needs narrower spacing.</p>
                 <div class="links">
-                  <a class="btn" href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/paper.pdf">论文 PDF</a>
-                  <a class="btn" href="coil/index.html">交互演示</a>
-                  <a class="btn" href="https://github.com/JH-ustc/helmholtz-coil-spacing">代码</a>
-                  <a class="btn" href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/matlab/results/sizes.csv">数据</a>
+                  <a class="btn" href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/paper.pdf">Paper PDF</a>
+                  <a class="btn" href="coil/index.html">Live demo</a>
+                  <a class="btn" href="https://github.com/JH-ustc/helmholtz-coil-spacing">Code</a>
+                  <a class="btn" href="https://github.com/JH-ustc/helmholtz-coil-spacing/blob/main/matlab/results/sizes.csv">Data</a>
                 </div>
               </div>
             </div>
           </li>
-          <li>
+          <li id="agent-governance">
             <div class="pub-row">
-              <a class="figure" href="https://github.com/JH-ustc/mini-agent" aria-label="mini-agent · 轻量级智能体工具框架">
+              <div class="figure">
+                <img class="teaser" src="assets/img/tickets.svg" width="400" height="258" alt="">
+              </div>
+              <div class="col-sm-9">
+                <h3 class="title">When should an agent close a ticket?</h3>
+                <p class="details">I designed six experiments with Microsoft’s Agent Governance Toolkit to test how user permissions and the source of a ticket ID affect an agent’s actions.</p>
+                <details class="project-note">
+                  <summary>Experiment results</summary>
+                  <div class="note-body">
+                    <p>In one experiment, I tested two policies on the same four simulated tasks. Both completed the allowed tasks. The difference appeared when the agent read a ticket ID in an external note.</p>
+                    <table>
+                      <caption>Simulated ticket tasks</caption>
+                      <thead><tr><th scope="col">Policy</th><th scope="col">Allowed tasks completed</th><th scope="col">Unauthorized closures</th></tr></thead>
+                      <tbody>
+                        <tr><th scope="row">Check permissions</th><td>2 of 2</td><td>1 of 2</td></tr>
+                        <tr><th scope="row">Also check the ID source</th><td>2 of 2</td><td>0 of 2</td></tr>
+                      </tbody>
+                    </table>
+                    <p>Checking the source kept that ticket open. These counts describe just the four test cases. <a href="https://github.com/microsoft/agent-governance-toolkit">Microsoft’s toolkit</a></p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </li>
+          <li id="paper-repro">
+            <div class="pub-row">
+              <div class="figure">
+                <img class="teaser" src="assets/img/repro.svg" width="400" height="258" alt="">
+              </div>
+              <div class="col-sm-9">
+                <h3 class="title">Paper Repro Assistant</h3>
+                <p class="details">I built a Python command-line tool that compares a research project’s requirements with the local environment. It ranks likely causes of a failed run and points to the relevant log lines.</p>
+                <details class="project-note">
+                  <summary>Evaluation</summary>
+                  <div class="note-body">
+                    <p>I compared diagnoses grounded in logs and environment checks with direct model answers. The tool also suggests a follow-up check for each possible cause.</p>
+                    <p>In a small pilot, the advantage I saw during development did not carry over to the held-out cases. The evaluation used model-based review, so I treat the result as preliminary.</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <h2 id="software">Software &amp; Tools</h2>
+      <div class="publications">
+        <ol class="bibliography">
+          <li id="studyside">
+            <div class="pub-row">
+              <div class="figure">
+                <img class="teaser" src="assets/img/studyside.svg" width="400" height="258" alt="">
+              </div>
+              <div class="col-sm-9">
+                <h3 class="title">StudySide · A Chrome study companion</h3>
+                <p class="details">I built a browser side panel that turns selected text or a cropped screenshot into a hint or a step-by-step explanation. Students can save questions locally for review.</p>
+                <details class="project-note">
+                  <summary>How it works</summary>
+                  <div class="note-body">
+                    <p>Choose a passage or crop a diagram, preview the selection and pick a study mode. The extension sends the selected material to a model you configure. You can also ask it to check your reasoning before revealing an answer.</p>
+                    <p>The review notebook stays in the browser and exports to JSON.</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </li>
+          <li id="anythingllm">
+            <div class="pub-row">
+              <div class="figure">
+                <img class="teaser" src="assets/img/tool-calls.svg" width="400" height="258" alt="">
+              </div>
+              <div class="col-sm-9">
+                <h3 class="title"><a href="https://github.com/JH-ustc/anything-llm">AnythingLLM · Tool calls and chat scrolling</a></h3>
+                <p class="details">In my fork, I recovered DeepSeek tool calls that appeared as plain text. I also fixed a scrolling issue so readers can stay on an earlier message while a response streams.</p>
+                <div class="links">
+                  <a class="btn" href="https://github.com/JH-ustc/anything-llm">My fork</a>
+                  <a class="btn" href="https://github.com/JH-ustc/anything-llm/commit/9848d5ee498f0a15a374f7c32c1e70952babdb8a">Tool call fix</a>
+                  <a class="btn" href="https://github.com/JH-ustc/anything-llm/commit/e0edd65488ea3aef72a45de2f7619f6eef25db61">Scroll fix</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li id="horizon">
+            <div class="pub-row">
+              <div class="figure">
+                <img class="teaser" src="assets/img/horizon.svg" width="400" height="258" alt="">
+              </div>
+              <div class="col-sm-9">
+                <h3 class="title">A daily research digest with Horizon</h3>
+                <p class="details">I configured Horizon to prioritize new benchmarks for personal AI agents in a daily email. I also wrote a Python checker for research feeds and software releases.</p>
+                <details class="project-note">
+                  <summary>Source checks</summary>
+                  <div class="note-body">
+                    <p>The checker distinguishes a feed with no entries from a failed request. It read all eight sources in the initial check, including two repositories with no releases.</p>
+                    <p>The checker passed 25 local tests covering empty feeds, HTTP errors and partial failures. The digest runs on <a href="https://github.com/Thysrael/Horizon">Horizon</a>.</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </li>
+          <li id="mini-agent">
+            <div class="pub-row">
+              <a class="figure" href="https://github.com/JH-ustc/mini-agent" aria-label="mini-agent · A small Python agent toolkit">
                 <img class="teaser" src="assets/img/mini-agent.svg" width="400" height="258" alt="">
               </a>
               <div class="col-sm-9">
-                <h3 class="title"><a href="https://github.com/JH-ustc/mini-agent">mini-agent · 轻量级智能体工具框架</a></h3>
-                <p class="details">这个 Python 项目演示了智能体如何注册和调用工具。可以在命令行中列出可用工具，再调用 upper 将输入的文本转为大写。</p>
+                <h3 class="title"><a href="https://github.com/JH-ustc/mini-agent">mini-agent · A small Python agent toolkit</a></h3>
+                <p class="details">I built a Python registry for command-line tools. It lists available tools as text or JSON and checks arguments before calling a tool.</p>
                 <div class="links">
-                  <a class="btn" href="https://github.com/JH-ustc/mini-agent">代码</a>
-                  <a class="btn" href="https://github.com/JH-ustc/mini-agent#quick-start">快速开始</a>
-                  <a class="btn" href="https://github.com/JH-ustc/mini-agent/tree/main/tests">测试</a>
+                  <a class="btn" href="https://github.com/JH-ustc/mini-agent">Code</a>
+                  <a class="btn" href="https://github.com/JH-ustc/mini-agent#quick-start">Quick start</a>
+                  <a class="btn" href="https://github.com/JH-ustc/mini-agent/tree/main/tests">Tests</a>
                 </div>
               </div>
             </div>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258">
+  <title>Three research feeds converging in a daily email digest</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#e3f3ff"/><stop offset="1" stop-color="#fff0d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="258" fill="url(#sky)"/>
+  <circle cx="289" cy="114" r="73" fill="#ffcb7c"/>
+  <g stroke="#51839e" stroke-width="4" fill="none">
+    <path d="M104 55H125C158 55 146 129 181 129H223M104 203H125C158 203 146 129 181 129M104 129H187"/>
+    <path d="M203 119l14 10-14 10"/>
+  </g>
+  <g fill="white" stroke-width="2.5" stroke="#779fb6">
+    <rect x="30" y="30" width="76" height="50" rx="6"/><rect x="30" y="104" width="76" height="50" rx="6"/><rect x="30" y="178" width="76" height="50" rx="6"/>
+  </g>
+  <path d="M42 48h50M42 122h50M42 196h50" stroke="#1d638f" stroke-width="6"/>
+  <path d="M42 63h33M42 137h42M42 211h26" stroke="#8daebd" stroke-width="5"/>
+  <rect x="224" y="95" width="146" height="100" rx="8" fill="#28608d"/>
+  <path d="M225 99l72 60 72-60" fill="#f7fbff" stroke-linejoin="round" stroke="#285d80" stroke-width="3"/>
+  <path d="M226 192l51-50m41 0 50 50" stroke="#83aed1" stroke-width="3"/>
+</svg>

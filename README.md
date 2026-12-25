@@ -1,24 +1,23 @@
-# Just Hugging · 个人主页
+# Just Hugging
 
-[中文首页](index.html) · [English](en.html) · [磁场演示](coil/index.html)
+[Homepage](https://jh-ustc.github.io/) · [Magnetic field simulation](https://jh-ustc.github.io/coil/)
 
-解压后用浏览器打开 `index.html` 即可预览。网站使用静态 HTML，不需要安装 Ruby、Jekyll 或 Node.js。图片、样式、英文字体和磁场演示均可离线使用。论文 PDF、原始数据和源代码链接指向 GitHub，需要联网。
+This is the English-language personal site of [JH-ustc](https://github.com/JH-ustc). It includes selected research, software projects and a browser-based simulation of residual magnetic fields.
 
-## 修改内容
+## Preview
 
-- `index.html` 和 `en.html` 分别是中文、英文主页。修改个人资料时请同步更新两个文件的标题、简介和左栏。
-- `#interests`、`#news` 和 `#projects` 分别对应研究兴趣、近期动态和项目。新增项目时可以复制现有的 `<li>` 条目，替换文字、图片和链接。
-- `assets/img/avatar.jpg` 是头像。保持文件名不变即可替换，建议使用正方形图片。
-- `assets/css/home.css` 管理本站的字体、颜色和移动端布局。原主题样式保留在 `style.css` 和 `publications.css`。
-- `coil/` 包含双语演示页，两种语言共用 `coil.js` 中的计算和绘图逻辑。
+Open `index.html` in a browser. The site uses static files and requires no build step. Styles, illustrations, fonts and simulation code are available offline. The linked repositories, paper and data table require a network connection.
 
-## 发布
+## Structure
 
-站点可以直接托管在 GitHub Pages。发布时将本目录内的文件放在所选发布源的根目录，保留 `.nojekyll` 和相对路径。账户主页使用仓库名 `jh-ustc.github.io`。详见 [GitHub Pages 中文指南](https://docs.github.com/zh/pages/quickstart)。
+- `index.html` contains the profile, interests, news and project summaries. Research and software appear in separate lists. Expandable notes use native HTML details elements.
+- `assets/css/home.css` contains the layout, typography, mobile and dark theme adjustments.
+- `assets/img/` contains the avatar and project illustrations.
+- `coil/index.html`, `coil/coil.css` and `coil/coil.js` implement the interactive simulation.
+- The two `en.html` files keep older links working. They forward query parameters and fragments to the English pages.
 
-## 来源
+GitHub Pages deploys the root of the main branch. Keep `.nojekyll` at the root.
 
-- 以 [Minimal Light 的静态版](https://github.com/yaoyao-liu/minimal-light/tree/3786d5d480d2cfb1e384ae83bf43752998d78f80/html_source_file) 为基础，使用其双栏布局、颜色和论文列表样式。
-- 个人资料与头像来自 [JH-ustc](https://github.com/JH-ustc)。项目见 [helmholtz-coil-spacing](https://github.com/JH-ustc/helmholtz-coil-spacing) 和 [mini-agent](https://github.com/JH-ustc/mini-agent)。
-- [磁场演示](https://github.com/JH-ustc/helmholtz-coil-spacing/tree/main/demo) 采用原项目的数值算法，增加了英文版和移动端布局。
-- 字体使用 Crimson Pro，GitHub 图标来自 Octicons。主题、字体、图标和演示代码各自的许可文本保存在 `licenses/` 下。
+## Credits
+
+The site adapts [Minimal Light](https://github.com/yaoyao-liu/minimal-light/tree/3786d5d480d2cfb1e384ae83bf43752998d78f80/html_source_file). The simulation uses the numerical method from [helmholtz-coil-spacing](https://github.com/JH-ustc/helmholtz-coil-spacing/tree/main/demo). The typeface is Crimson Pro and the GitHub icon is from Octicons. Their respective license files are in [licenses](licenses/).

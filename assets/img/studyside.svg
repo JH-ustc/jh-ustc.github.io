@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258">
+  <title>StudySide selection and hints in a browser side panel</title>
+  <rect width="400" height="258" fill="#e9ecf9"/>
+  <rect x="23" y="24" width="354" height="210" rx="12" fill="#fff" stroke="#a0a8c9" stroke-width="2"/>
+  <path d="M24 57h352M232 57v176" stroke="#bac1db" stroke-width="2"/>
+  <g fill="#7884a4"><circle cx="42" cy="41" r="4"/><circle cx="55" cy="41" r="4"/><circle cx="68" cy="41" r="4"/></g>
+  <path d="M50 82h115" stroke="#354577" stroke-width="8"/>
+  <path d="M50 102h152M50 114h121M50 179h142M50 191h155M50 203h96" stroke="#c2c8d7" stroke-width="5"/>
+  <rect x="43" y="126" width="162" height="40" rx="3" fill="#e0e7ff" stroke="#566cc6" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="124" y="154" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="27" fill="#273f82">e<tspan dy="-11" font-size="18">iπ</tspan><tspan dy="11"> + 1 = 0</tspan></text>
+  <path d="M190 152l9 38 6-13 11-5Z" stroke="white" stroke-width="2" fill="#263d69"/>
+  <path d="M247 82h114" stroke="#616fbe" stroke-width="8"/>
+  <rect x="247" y="101" width="114" height="57" rx="6" fill="#edf0ff"/>
+  <path d="M259 115h89M259 128h72M259 141h80" stroke-width="5" stroke="#7b87bf"/>
+  <rect x="247" y="174" width="114" height="38" rx="7" fill="#465ba6"/>
+  <text x="304" y="201" text-anchor="middle" font-size="23" font-family="Segoe UI,Arial,sans-serif" fill="white">Hint</text>
+</svg>

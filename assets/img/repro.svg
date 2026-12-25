@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258">
+  <title>Comparing a research paper with an execution log</title>
+  <rect width="400" height="258" fill="#f5efe5"/>
+  <g transform="rotate(-6 118 125)">
+    <rect x="48" y="28" width="148" height="201" rx="4" fill="#dfd3c0"/>
+    <rect x="44" y="24" width="148" height="201" rx="4" fill="#fffefb" stroke="#c4ab87" stroke-width="2"/>
+    <path d="M63 51h109M71 63h92" stroke="#284760" stroke-width="6"/>
+    <path d="M63 85H173M63 95h99M63 105h108M63 115h87M63 136h46M63 146h41M63 156h36M63 166h46M63 176h40M63 186h44M63 196h34" stroke="#9ba6ac" stroke-width="4"/>
+    <path d="M119 166l13-21 14 5 20-22" stroke="#c87940" stroke-width="4" fill="none"/>
+    <path d="M120 177H173M120 187h50M120 197h38" stroke="#9ba6ac" stroke-width="4"/>
+  </g>
+  <rect x="206" y="59" width="161" height="138" rx="9" fill="#2a4056"/>
+  <path d="M223 86l10 8-10 8M241 102h15" stroke="#f2bd74" stroke-width="4" fill="none"/>
+  <path d="M222 121h95M222 135h124M222 149h108M222 163h84" stroke="#c0d6e4" stroke-width="5"/>
+  <g stroke="#304f69" fill="none" stroke-linecap="round">
+    <path d="M220 166l51 55" stroke-width="21"/>
+    <circle cx="192" cy="132" r="50" fill="#fbfdff" stroke-width="9"/>
+    <path d="M163 116h18m7 0h31m-56 17h37m8 0h12m-57 17h20" stroke-width="6"/>
+    <path d="M194 150h24" stroke="#ca662c" stroke-width="9"/>
+  </g>
+</svg>
