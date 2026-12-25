@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="258" viewBox="0 0 400 258">
+  <title>Table tennis paddle and tournament checklist</title>
+  <rect width="400" height="258" fill="#1d6472"/>
+  <path d="M0 0H400V58L0 208Z" fill="#216e7a"/>
+  <path d="M0 207 400 57M33 0l97 258" fill="none" stroke="#c1e3dd" stroke-width="5"/>
+  <g transform="rotate(9 285 137)">
+    <rect x="224" y="59" width="142" height="168" rx="10" fill="#093b49" opacity=".42"/>
+    <rect x="217" y="51" width="142" height="168" rx="10" fill="#f6fbfa"/>
+    <rect x="254" y="41" width="67" height="23" rx="6" fill="#aacdd2"/>
+    <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="6">
+      <path d="M275 95h58m-58 38h44m-44 38h55" stroke="#5b7c8b" stroke-width="8"/>
+      <path d="m237 95 7 7 13-16m-20 47 7 7 13-16" stroke="#208178"/>
+      <rect x="239" y="163" width="16" height="16" rx="2" stroke="#9fbabc" stroke-width="4"/>
+    </g>
+  </g>
+  <g transform="translate(141 100) rotate(35)">
+    <ellipse cx="12" cy="8" rx="66" ry="73" fill="#0c4655" opacity=".55"/>
+    <path d="M-11 51h22l7 105q-18 6-36 0Z" fill="#0c4655" opacity=".55" transform="translate(9 3)"/>
+    <path d="M-28 63Q-66 46-66-6C-66-96 66-96 66-6Q66 46 28 63L12 83h-24Z" fill="#1a303f"/>
+    <path d="M-31 58Q-66 39-66-11C-66-101 66-101 66-11Q66 39 31 58L12 80h-24Z" fill="#edbb7e"/>
+    <path d="M-32 54Q-66 34-66-15C-66-104 66-104 66-15Q66 34 32 54Z" fill="#e85543"/>
+    <path d="M-33 54H32L13 81H-13Z" fill="#f7d198"/>
+    <path d="M-13 57h26l5 95q-18 7-36 0Z" fill="#d3975e"/>
+    <path d="M-8 57H8l4 96h-24Z" fill="#183d52"/>
+    <path d="M-52-19q2-29 26-42" stroke="#ff9782" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+  <ellipse cx="180" cy="206" rx="20" ry="13" fill="#103e49" opacity=".46"/>
+  <circle cx="175" cy="191" r="20" fill="#d2e4e6"/>
+  <circle cx="172" cy="187" r="17" fill="#fff"/>
+</svg>

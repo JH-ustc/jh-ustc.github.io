@@ -2,7 +2,7 @@
 
 [Homepage](https://jh-ustc.github.io/) · [Magnetic field simulation](https://jh-ustc.github.io/coil/)
 
-This is the English-language personal site of [JH-ustc](https://github.com/JH-ustc). It includes selected research, software projects and a browser-based simulation of residual magnetic fields.
+This is the English-language personal site of [JH-ustc](https://github.com/JH-ustc). It features research on AI agent permissions, software projects including [Sydaris](https://github.com/USTC-Student-TableTennisAssociation/association-management), and coursework in electromagnetism.
 
 ## Preview
 
@@ -10,7 +10,7 @@ Open `index.html` in a browser. The site uses static files and requires no build
 
 ## Structure
 
-- `index.html` contains the profile, interests, news and project summaries. Research and software appear in separate lists. Expandable notes use native HTML details elements.
+- `index.html` contains the profile, interests, news and project summaries. Research, software and coursework appear in separate lists. Expandable notes use native HTML details elements.
 - `assets/css/home.css` contains the layout, typography, mobile and dark theme adjustments.
 - `assets/img/` contains the avatar and project illustrations.
 - `coil/index.html`, `coil/coil.css` and `coil/coil.js` implement the interactive simulation.
